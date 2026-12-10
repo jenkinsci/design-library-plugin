@@ -1,5 +1,3 @@
-@use "../abstracts/mixins";
-
 .jdl-colors-tag {
   background-image: -webkit-linear-gradient(
     45deg,
@@ -50,7 +48,6 @@
       gap: calc(var(--jdl-spacing) * 0.5);
 
       .jdl-colors__item__title {
-        @include mixins.base-text;
         display: flex;
         align-items: center;
         gap: 0.5rem;
@@ -85,7 +82,6 @@
         padding-left: 1rem;
 
         .jdl-colors__item__contents__description {
-          @include mixins.base-text;
           margin: 0;
         }
 

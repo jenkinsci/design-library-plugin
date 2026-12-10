@@ -1,24 +1,18 @@
-@use "mixins";
-
 .jdl-subtitle {
-  @include mixins.base-text;
   margin: calc(var(--jdl-spacing) * -0.25) 0 var(--jdl-spacing) 0;
   color: var(--text-color-secondary);
 }
 
 .jdl-paragraph {
-  @include mixins.base-text;
   max-width: 100ch;
   margin: 0;
 }
 
 .jdl-list {
-  @include mixins.base-text;
   margin: 0;
 }
 
 .jdl-important-point {
-  @include mixins.base-text;
   position: relative;
   font-weight: 500;
   padding-left: calc(1.5rem + 1ch);

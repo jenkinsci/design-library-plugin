@@ -63,7 +63,7 @@ THE SOFTWARE.
             </j:if>
           </l:app-bar>
 
-          <p class="jdl-subtitle">${it.description}</p>
+          <p class="jenkins-page-description">${it.description}</p>
 
           <d:invokeBody/>
 
