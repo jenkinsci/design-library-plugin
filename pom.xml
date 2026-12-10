@@ -61,7 +61,7 @@ THE SOFTWARE.
     <gitHubRepo>jenkinsci/design-library-plugin</gitHubRepo>
     <!-- https://www.jenkins.io/doc/developer/plugin-development/choosing-jenkins-baseline/ -->
     <jenkins.baseline>2.541</jenkins.baseline>
-    <jenkins.version>2.593-SNAPSHOT</jenkins.version>
+    <jenkins.version>2.594</jenkins.version>
     <node.version>26.13.1</node.version>
     <npm.version>12.2.2</npm.version>
     <spotless.check.skip>false</spotless.check.skip>
