@@ -1,4 +1,3 @@
-@use "../abstracts/mixins";
 @use "../abstracts/symbols";
 
 .jdl-dos-donts {
@@ -28,7 +27,7 @@
 
   &__heading {
     margin: 0;
-    font-size: 1.125rem;
+    font-size: 1rem;
     font-weight: var(--font-bold-weight);
     text-box: cap alphabetic;
     color: var(--jdl-dos-donts-accent);
@@ -44,14 +43,11 @@
   }
 
   &__item {
-    @include mixins.base-text;
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     gap: 1rem;
     align-items: start;
     margin: 0;
-    font-size: 0.9375rem;
-    line-height: 1.66;
   }
 
   &__marker {
@@ -86,7 +82,7 @@
   &__content {
     min-width: 0;
     overflow-wrap: anywhere;
-    margin-top: 0.25rem;
+    margin-top: calc((2rem - 1lh) / 2);
 
     > :first-child {
       margin-top: 0;

@@ -12,12 +12,12 @@
       <j:out value="${it.markdownRenderer.section(attrs.title, attrs.description, body)}" />
     </j:when>
     <j:otherwise>
-      <section class="jdl-section ${hideBorder ? 'jdl-section--no-border' : ''}">
+      <section class="jenkins-section jenkins-section--bottom-padding ${hideBorder ? 'jenkins-section--no-border' : ''}">
         <j:if test="${attrs.title != null}">
-          <h2 class="jdl-section__title">${attrs.title}</h2>
+          <h2 class="jenkins-section__title">${attrs.title}</h2>
         </j:if>
         <j:if test="${attrs.description != null}">
-          <div class="jdl-section__description"><j:out value="${attrs.description}" /></div>
+          <div class="jenkins-section__description"><j:out value="${attrs.description}" /></div>
         </j:if>
         <d:invokeBody />
       </section>
