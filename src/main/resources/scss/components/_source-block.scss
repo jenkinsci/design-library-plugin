@@ -31,8 +31,8 @@ $jdl-component-code-controls-spacing: 0.75rem;
 }
 
 .jdl-component-code {
-  --prism-background: var(--card-background);
-  background: var(--card-background);
+  --prism-background: var(--elevation-3-background);
+  background: var(--elevation-3-background);
   position: relative;
   display: grid;
   align-items: center;
@@ -93,7 +93,7 @@ $jdl-component-code-controls-spacing: 0.75rem;
   }
 
   &__tab-bar {
-    background: var(--card-background);
+    background: var(--elevation-3-background);
     border-top: var(--jenkins-border);
     border-left: var(--jenkins-border);
     border-right: var(--jenkins-border);
