@@ -21,9 +21,9 @@
   },
   "homepage": "https://github.com/jenkinsci/design-library-plugin#readme",
   "devDependencies": {
-    "autoprefixer": "10.6.2",
+    "autoprefixer": "10.7.0",
     "postcss-cli": "12.0.0",
-    "sass": "1.107.1",
+    "sass": "1.108.2",
     "prettier": "3.10.1"
   }
 }
