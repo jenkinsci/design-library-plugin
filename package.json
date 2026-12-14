@@ -24,6 +24,6 @@
     "autoprefixer": "10.7.1",
     "postcss-cli": "12.0.0",
     "sass": "1.108.2",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   }
 }
