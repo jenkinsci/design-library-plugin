@@ -4,7 +4,8 @@
   width: 250px;
   aspect-ratio: 16 / 10;
   border-radius: 1rem;
-  background: var(--elevation-3-background);
+  // TODO: drop the var(--background) fallback once the baseline is 2.593 or newer
+  background: var(--elevation-3-background, var(--background));
   box-shadow: var(--jdl-box-shadow);
   overflow: hidden;
 
