@@ -1,8 +1,10 @@
 window.addEventListener("load", () => {
-  const tabBar = document.querySelector(".tabBar");
-  const twoPaneTab = tabBar.querySelector(".tab:first-of-type");
-  const onePaneTab = tabBar.querySelector(".tab:nth-of-type(2)");
-  const fullscreenTab = tabBar.querySelector(".tab:last-of-type");
+  // TODO: drop ".tabBar" and ".tab" once the baseline includes jenkinsci/jenkins#28063
+  const tabBar = document.querySelector(".jenkins-tabs, .tabBar");
+  const tabs = tabBar.querySelectorAll(":scope > a, :scope > .tab");
+  const twoPaneTab = tabs[0];
+  const onePaneTab = tabs[1];
+  const fullscreenTab = tabs[2];
   const layoutPreview = document.querySelector("#layout-preview");
 
   function resetLayoutPreview() {
