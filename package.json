@@ -23,7 +23,7 @@
   "devDependencies": {
     "autoprefixer": "10.7.1",
     "postcss-cli": "12.0.0",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "prettier": "3.10.2"
   }
 }
