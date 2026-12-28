@@ -1,0 +1,4 @@
+<j:set var="tooltip" value="${h.htmlAttributeEscape(it.displayName)}" />
+<button tooltip="${tooltip}" data-html-tooltip="${tooltip}" class="jenkins-button jenkins-button--primary">
+  Hover over me
+</button>

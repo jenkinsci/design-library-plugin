@@ -35,5 +35,19 @@
       </s:group>
       <s:important-point>${%warning}</s:important-point>
     </s:section>
+
+    <s:section title="${%Supporting Jenkins versions before 2.380}">
+      <s:paragraph>${%compatibility-description}</s:paragraph>
+      <j:set var="tooltip" value="${h.htmlAttributeEscape(it.displayName)}" />
+
+      <s:group>
+        <s:preview>
+          <button tooltip="${tooltip}" data-html-tooltip="${tooltip}" class="jenkins-button jenkins-button--primary">
+            Hover over me
+          </button>
+        </s:preview>
+        <s:code file="compatible-tooltip.jelly" />
+      </s:group>
+    </s:section>
   </s:layout>
 </j:jelly>
