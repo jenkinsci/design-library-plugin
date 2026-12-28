@@ -28,7 +28,7 @@ public class Links extends UISample implements ModelObjectWithContextMenu, Model
       return new ContextMenu().from(this,request,response);
     } else {
       /*
-       otherwise you can also programatically create them.
+       otherwise you can also programmatically create them.
        see the javadoc for various convenience methods to add items
        */
       return new ContextMenu()
