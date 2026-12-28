@@ -17,17 +17,22 @@ document.addEventListener("DOMContentLoaded", () => {
     const tabBar = document.createElement("div");
     tabBar.className = "jdl-component-code__tab-bar";
 
+    const tabs = document.createElement("div");
+    tabs.className = "jenkins-tabs";
+    tabBar.append(tabs);
+
     // Add tabs for each tab pane in this group
     tabPanes.forEach((tabPane, index) => {
       const tabPaneTitle = tabPane.querySelector(".jdl-tab-pane__title");
       tabPaneTitle.style.display = "none";
 
-      const tab = document.createElement("button");
-      tab.className = "tab";
+      const tab = document.createElement("a");
+      tab.href = "#";
+      tab.className = "jenkins-tabs__tab";
 
       // Mark the first tab as active
       if (index === 0) {
-        tab.classList.add("active");
+        tab.classList.add("jenkins-tabs__tab--selected");
       }
 
       // Add click event to each tab
@@ -35,10 +40,10 @@ document.addEventListener("DOMContentLoaded", () => {
         e.preventDefault();
 
         // Remove active class from all tabs in this tab group
-        tabBar.querySelectorAll(".tab").forEach((tab) => {
-          tab.classList.remove("active");
+        tabs.querySelectorAll("a").forEach((otherTab) => {
+          otherTab.classList.remove("jenkins-tabs__tab--selected");
         });
-        tab.classList.add("active");
+        tab.classList.add("jenkins-tabs__tab--selected");
 
         // Hide all tab panes in this group
         tabPanes.forEach((tabPane) => {
@@ -52,10 +57,11 @@ document.addEventListener("DOMContentLoaded", () => {
       tab.innerText = tabPaneTitle.textContent;
 
       // Append the tab to the tab bar
-      tabBar.append(tab);
+      tabs.append(tab);
     });
 
     // Insert the tab bar before the first tab pane in this group
     tabGroup.insertBefore(tabBar, tabPanes[0]);
+    Behaviour.applySubtree(tabBar, true);
   });
 });

@@ -29,7 +29,9 @@ THE SOFTWARE.
       <s:section hideBorder="true">
         <s:group>
           <s:preview fullWidth="true">
-            <f:property field="config" />
+            <f:form>
+              <f:property field="config" />
+            </f:form>
           </s:preview>
           <s:code-panes>
             <s:code-pane title="Config.java">

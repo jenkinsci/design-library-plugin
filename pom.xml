@@ -29,7 +29,7 @@ THE SOFTWARE.
   <parent>
     <groupId>org.jenkins-ci.plugins</groupId>
     <artifactId>plugin</artifactId>
-    <version>6.2250.va_d01d559a_209</version>
+    <version>6.2268.v7f93f89e0e95</version>
     <relativePath />
   </parent>
 
@@ -61,8 +61,8 @@ THE SOFTWARE.
     <gitHubRepo>jenkinsci/design-library-plugin</gitHubRepo>
     <!-- https://www.jenkins.io/doc/developer/plugin-development/choosing-jenkins-baseline/ -->
     <jenkins.baseline>2.541</jenkins.baseline>
-    <jenkins.version>2.594</jenkins.version>
-    <node.version>26.13.1</node.version>
+    <jenkins.version>2.595</jenkins.version>
+    <node.version>26.15.1</node.version>
     <npm.version>12.2.3</npm.version>
     <spotless.check.skip>false</spotless.check.skip>
     <ban-junit4-imports.skip>false</ban-junit4-imports.skip>
