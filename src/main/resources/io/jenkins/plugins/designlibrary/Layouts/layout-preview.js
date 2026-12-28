@@ -1,7 +1,6 @@
 window.addEventListener("load", () => {
-  // TODO: drop ".tabBar" and ".tab" once the baseline includes jenkinsci/jenkins#28063
-  const tabBar = document.querySelector(".jenkins-tabs, .tabBar");
-  const tabs = tabBar.querySelectorAll(":scope > a, :scope > .tab");
+  const tabBar = document.querySelector(".jenkins-tabs");
+  const tabs = tabBar.querySelectorAll(":scope > a");
   const twoPaneTab = tabs[0];
   const onePaneTab = tabs[1];
   const fullscreenTab = tabs[2];
