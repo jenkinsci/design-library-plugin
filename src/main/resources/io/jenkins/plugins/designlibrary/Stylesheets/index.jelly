@@ -26,7 +26,7 @@ THE SOFTWARE.
 <j:jelly xmlns:j="jelly:core" xmlns:s="/lib/samples">
   <s:layout>
     <s:section title="Naming">
-      <s:paragraph>Classnames should follow <a class="jdl-link" href="https://getbem.com">Block Element Modifier (BEM) methodology</a> and be prefixed.</s:paragraph>
+      <s:paragraph>Classnames should follow <a class="jdl-link" href="https://en.bem.info/methodology/">Block Element Modifier (BEM) methodology</a> and be prefixed.</s:paragraph>
 
       <div class="jdl-bem-table">
         <div>
