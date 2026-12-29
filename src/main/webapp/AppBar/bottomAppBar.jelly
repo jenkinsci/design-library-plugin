@@ -1,6 +1,6 @@
-<div>
+<form method="post">
   <f:bottomButtonBar>
     <f:submit value="Save" />
     <f:apply />
   </f:bottomButtonBar>
-</div>
+</form>
