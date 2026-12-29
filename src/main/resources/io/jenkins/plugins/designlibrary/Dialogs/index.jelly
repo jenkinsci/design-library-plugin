@@ -85,7 +85,7 @@
             </div>
           </dialog>
         </s:preview>
-        <s:code language="java" file="confirm.js" code="showConfirm()" callback="showConfirm"/>
+        <s:code language="java" file="confirm.js" callback="showConfirm" />
       </s:group>
       <s:paragraph>${%confirmations}</s:paragraph>
     </s:section>
