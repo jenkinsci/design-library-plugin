@@ -40,10 +40,8 @@
               <div />
             </div>
             <f:bottomButtonBar>
-              <button class="jenkins-button jenkins-button--primary">
-                Save
-              </button>
-              <button class="jenkins-button">Apply</button>
+              <f:submit value="Save" />
+              <button type="button" class="jenkins-button">Apply</button>
             </f:bottomButtonBar>
           </div>
         </s:preview>
