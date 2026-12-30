@@ -1,0 +1,37 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:s="/lib/samples">
+  <s:layout>
+    <s:section title="${%headings}" description="${%headings.description}">
+      <s:group>
+        <s:preview>
+          <div>
+            <h3 class="jenkins-section__title">Build history</h3>
+            <p class="jenkins-section__description">Recent builds of the main branch.</p>
+          </div>
+        </s:preview>
+        <s:code file="headings.jelly" />
+      </s:group>
+    </s:section>
+
+    <s:section title="${%secondary}" description="${%secondary.description}">
+      <s:group>
+        <s:preview>
+          <p>
+            Build #42
+            <span class="jenkins-!-text-color-secondary">(5 min ago)</span>
+          </p>
+        </s:preview>
+        <s:code file="secondary.jelly" />
+      </s:group>
+    </s:section>
+
+    <s:section title="${%emphasis}" description="${%emphasis.description}">
+      <s:group>
+        <s:preview>
+          <p>Delete <em>all</em> builds? <strong>This cannot be undone.</strong></p>
+        </s:preview>
+        <s:code file="emphasis.jelly" />
+      </s:group>
+    </s:section>
+  </s:layout>
+</j:jelly>
