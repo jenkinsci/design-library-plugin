@@ -1,4 +1,4 @@
 <?jelly escape-by-default='true'?>
 <j:jelly xmlns:j="jelly:core" xmlns:st="jelly:stapler">
-  <st:adjunct includes="io.jenkins.plugins.example.chart" />
+  <st:adjunct includes="io.jenkins.plugins.example.chartAssets" />
 </j:jelly>
