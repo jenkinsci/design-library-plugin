@@ -17,6 +17,8 @@ This plugin contains:
 
 ## Contributing
 
+See [Contributing samples](CONTRIBUTING.md) to add a component or improve an existing example.
+
 You can open this project as a [Gitpod workspace](https://www.gitpod.io/) which comes pre-configured with all the tools you will need.
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/jenkinsci/design-library-plugin)
