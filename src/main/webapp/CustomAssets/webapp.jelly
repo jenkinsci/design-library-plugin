@@ -1,0 +1,2 @@
+<link rel="stylesheet" href="${resURL}/plugin/example/assets/chart.css" />
+<script src="${resURL}/plugin/example/assets/chart.js" defer="defer"></script>

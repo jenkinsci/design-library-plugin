@@ -1,0 +1,54 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:s="/lib/samples">
+  <s:layout>
+    <s:section title="Adjuncts">
+      <s:paragraph>
+        Prefer an adjunct when a Jelly view needs custom CSS or JavaScript.
+        Jenkins includes each adjunct once per page, even when the same component appears several times.
+      </s:paragraph>
+      <s:paragraph>
+        If <code>chart.jelly</code> sits alongside <code>chart.css</code> and <code>chart.js</code>,
+        the <code>chart</code> adjunct also renders the Jelly file where you include the adjunct.
+        Including it inside <code>chart.jelly</code> nests a second copy of the view.
+      </s:paragraph>
+      <s:paragraph>
+        To avoid this, give the assets a different base name from the view.
+        Place <code>chartAssets.css</code>, <code>chartAssets.js</code>, or both in
+        <code>src/main/resources/io/jenkins/plugins/example/</code>.
+        Use the path relative to <code>src/main/resources</code>, replace slashes with dots and omit the file extension.
+      </s:paragraph>
+      <s:code file="adjunct.jelly" />
+      <s:paragraph>
+        Keep JavaScript in the external file so the view works with the
+        <a class="jdl-link" href="https://www.jenkins.io/doc/developer/security/csp/">Jenkins Content Security Policy</a>.
+      </s:paragraph>
+    </s:section>
+
+    <s:section title="Static files in src/main/webapp">
+      <s:paragraph>
+        Use <code>src/main/webapp</code> when you need a direct URL, for example to load a script with
+        <code>defer</code>. Put <code>chart.css</code> and <code>chart.js</code> in
+        <code>src/main/webapp/assets/</code> and replace <code>example</code> with your plugin ID.
+      </s:paragraph>
+      <s:code file="webapp.jelly" />
+      <s:paragraph>
+        The <code>resURL</code> variable accounts for the Jenkins context path and resource cache.
+        Include these tags only once in the page layout to avoid loading the script multiple times.
+      </s:paragraph>
+    </s:section>
+
+    <s:section title="Build tools">
+      <s:paragraph>
+        Plain CSS and JavaScript need no extra build step. For Sass, TypeScript or bundled modules, run the
+        frontend build from Maven before packaging the plugin. Load the generated CSS and JavaScript with
+        either approach above.
+      </s:paragraph>
+      <s:paragraph>
+        For example, the Design Library uses
+        <a class="jdl-link" href="https://github.com/jenkinsci/design-library-plugin/blob/master/pom.xml">frontend-maven-plugin</a>
+        to run an <a class="jdl-link" href="https://github.com/jenkinsci/design-library-plugin/blob/master/package.json">npm build script</a>
+        that compiles Sass and runs PostCSS. Its layout loads the resulting stylesheet as an adjunct.
+      </s:paragraph>
+    </s:section>
+  </s:layout>
+</j:jelly>
